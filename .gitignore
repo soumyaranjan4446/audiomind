@@ -1,0 +1,19 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large audio files
+*.wav
+*.mp3
+*.mp4
+*.m4a
+
+# Qdrant local data
+qdrant_storage/
+
+# IDE
+.vscode/
+*.resolved
